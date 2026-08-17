@@ -165,56 +165,57 @@ plt.axis("off")
 
 ## Output:
 ### Original Image
-
-
-
+<img width="364" height="501" alt="image" src="https://github.com/user-attachments/assets/1a121715-d767-4fb5-b490-b61d49b91e7c" />
 
 ### Image with Line
-<img width="1327" height="887" alt="image" src="https://github.com/user-attachments/assets/68ab07cc-6f66-45db-afd3-8d0cff191dcb" />
+<img width="402" height="499" alt="image" src="https://github.com/user-attachments/assets/8359010d-8298-43a7-8bf3-8cddd22b3677" />
 
 
 ### Image with Circle
 
-<img width="1325" height="882" alt="image" src="https://github.com/user-attachments/assets/00636b20-d82c-4b9d-b505-c38e0f33db00" />
-
+<img width="379" height="494" alt="image" src="https://github.com/user-attachments/assets/0f8afca7-b06c-4edb-95a7-8205f7e00f51" />
 
 ### Image with Rectangle
-
-<img width="1340" height="897" alt="image" src="https://github.com/user-attachments/assets/af99ab34-83ea-493d-8ccd-59d89f05e694" />
+<img width="408" height="517" alt="image" src="https://github.com/user-attachments/assets/1bad517e-a3ed-48fe-adb8-10ab2b188236" />
 
 ### Image with Text
-
-<img width="1336" height="891" alt="image" src="https://github.com/user-attachments/assets/5e904f70-4192-4424-8c2f-9fdaf4c153d7" />
+<img width="363" height="492" alt="image" src="https://github.com/user-attachments/assets/b522f50f-a635-4f73-ba0d-3e732495dd5c" />
 
 
 ### HSV, Gray and YCrCb Images
 
-<img width="1327" height="892" alt="image" src="https://github.com/user-attachments/assets/a14ca73d-209f-4d20-b049-11538501e318" />
+<img width="368" height="498" alt="image" src="https://github.com/user-attachments/assets/1ebc324b-3aba-421a-9fd5-7f7e7f8eaace" />
 
 
-<img width="1332" height="892" alt="image" src="https://github.com/user-attachments/assets/42ed344d-a0c4-44bf-a202-e1f1802187b9" />
+<img width="405" height="511" alt="image" src="https://github.com/user-attachments/assets/8e00f5cd-e933-4c2f-b556-52cbdc4d845a" />
+
+<img width="418" height="517" alt="image" src="https://github.com/user-attachments/assets/eaef6fe2-4e3d-4e13-b40e-62cb7a649eb4" />
 
 
-<img width="1322" height="885" alt="image" src="https://github.com/user-attachments/assets/2378beb0-67a7-4ec3-a472-92a04893c57d" />
+<img width="394" height="527" alt="image" src="https://github.com/user-attachments/assets/69c58cc9-4fb4-44de-b37b-d130e590be55" />
 
+<img width="448" height="509" alt="image" src="https://github.com/user-attachments/assets/983cf38c-3072-49be-80b1-6ff3f50f013b" />
 
 
 
 ### Resized Image
 
-<img width="845" height="587" alt="image" src="https://github.com/user-attachments/assets/94953085-96d5-4020-9111-ba93168ff0d7" />
+<img width="623" height="508" alt="image" src="https://github.com/user-attachments/assets/bb176c58-c562-4982-99f0-aa7145498c72" />
+
 
 
 ### Cropped ROI
 
-<img width="377" height="381" alt="image" src="https://github.com/user-attachments/assets/84ce15af-6669-46b4-995a-d64dbf814e06" />
+<img width="538" height="530" alt="image" src="https://github.com/user-attachments/assets/6098c09e-9ae3-47ae-b28c-296f6dd897a9" />
+
 
 ### Flipped Images
 
-<img width="1328" height="880" alt="image" src="https://github.com/user-attachments/assets/e39f827c-6822-4450-8672-1c810baaf2ad" />
+<img width="379" height="512" alt="image" src="https://github.com/user-attachments/assets/a23278a2-9194-4e0d-ab64-039ebed1c0b0" />
 
 
-<img width="1312" height="887" alt="image" src="https://github.com/user-attachments/assets/abb8e088-29e9-4524-8ab4-24d3298d82a8" />
+<img width="359" height="499" alt="image" src="https://github.com/user-attachments/assets/193aa810-d5bc-4402-9f38-375194198207" />
+
 
 
 ## Result:
