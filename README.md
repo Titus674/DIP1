@@ -1,5 +1,6 @@
 # Image-Handling-and-Pixel-Transformations-Using-OpenCV 
-
+### Name : Titus Ratna Kumar Karivella 
+### Register number : 212224230292
 ## AIM:
 Write a Python program using OpenCV that performs the following tasks:
 
